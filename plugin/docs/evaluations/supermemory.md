@@ -2,7 +2,7 @@
 
 **Repo:** [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory)
 **Stars:** 27,206 | **Last updated:** 2026-06-19 (pushed) | **License:** MIT | **Packages:** npm `supermemory`, PyPI `supermemory`
-**Last verified:** 2026-11-15  <!-- re-checked this run: still not runnable here — `/var/run/docker.sock` exists but `docker info` fails for this user (no docker gid), and npm/PyPI client SDKs need a running instance + API key; source-grounded review only -->
+**Last verified:** 2026-11-29  <!-- re-checked this run: SDK-probe + env re-check confirm still not runnable here. No `docker` binary on this Windows host and no SUPERMEMORY_API_KEY; the PyPI `supermemory` client refuses to run any call without a key, and self-hosting needs the docker-compose stack. Source-grounded review only. -->
 **Dev loop stage:** Memory & Context (cross-cutting — persistent memory + context layer for AI apps and agents)
 **Layer:** Infrastructure (memory/context engine + hosted app; cloud API or fully self-hostable)
 
@@ -26,13 +26,22 @@ It ships TS + Python SDKs, a hosted dashboard/console, and a documented self-hos
 
 **Evidence:** REVIEW
 
-**Source-grounded inspection — not installed, not run.** No SDK wired in, no memory store exercised, no benchmark reproduced. Claims (including the #1 benchmark positioning and the ~50ms profile latency) come from the repository's own README and metadata, not observed behavior.
+**Source-grounded inspection — not installed-as-a-service, not run.** The engine was not exercised: no memory store started, no benchmark reproduced. Claims (including the #1 benchmark positioning and the ~50ms profile latency) come from the repository's README and metadata, not observed engine behavior.
 
-**Environment check (2026-11-15):** self-hosting supermemory means the documented docker-compose stack (Postgres/pgvector, Redis, the Node engine); `/var/run/docker.sock` exists but `docker info` fails for this user (no docker gid) and `sudo` is off-limits, so the stack cannot be started here. `npm view supermemory` resolves, but the npm `supermemory` and PyPI `supermemory` packages are client SDKs only — they require a running instance and an API key, neither available on this box. No hands-on run was possible, so this stays a source-grounded review and the verdict remains `discovery-log`.
+**Environment re-check (2026-11-29, this run):** self-hosting supermemory means the documented docker-compose stack (Postgres/pgvector, Redis, the Node engine). There is **no `docker` binary on this Windows host** (`command -v docker` → not found; no Podman either), so the stack cannot be brought up here. The PyPI client SDK resolves and installs (`uv pip install supermemory` → 5.0.1), and its surface was probed directly: `supermemory.Client.__init__` takes `api_key` / `base_url` / `http_client`, i.e. it is a pure HTTP client, not a memory store. Calling it with no endpoint configured fails closed:
+
+```
+SM_API_KEY set: False
+CALL FAILED: SupermemoryError  The api_key client option must be set either by passing api_key
+  to the client or by setting the SUPERMEMORY_API_KEY environment variable
+```
+
+So the SDK cannot stand in for the engine: it needs a running instance and an API key, neither available on this box. No hands-on run was possible, so this stays a source-grounded review and the verdict remains `discovery-log`.
 
 ```bash
 gh api repos/supermemoryai/supermemory --jq '{stars,license:.license.spdx_id,pushed:.pushed_at}'   # 27.2K, MIT
-gh api repos/supermemoryai/supermemory/readme --jq '.content' | base64 -d | head -60   # engine scope, benchmarks, connectors, multimodal
+command -v docker   # → not found (no self-host path on this host)
+uv pip install supermemory && python probe.py   # client imports; Client(api_key, base_url) is HTTP-only
 ```
 
 ## What worked
