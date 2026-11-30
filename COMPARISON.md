@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 934 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 936 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -632,6 +632,8 @@ All 934 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | ltrace | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | agent-track | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | kanzo | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| canban | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| agent-autoloop | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | Clawdeck | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | CodingPlanQuota | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 
@@ -1024,10 +1026,10 @@ All 934 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | Review | 97 | 28 | 3 | 29% |
 | Ship | 5 | 2 | 1 | 40% |
 | Reflect | 10 | 5 | 3 | 50% |
-| Outer Loop | 81 | 22 | 3 | 27% |
+| Outer Loop | 83 | 22 | 3 | 27% |
 | Skills & Plugins | 123 | 42 | 4 | 34% |
 | Memory & Context | 80 | 31 | 2 | 39% |
 | MCP Servers | 57 | 20 | 2 | 35% |
 | Research & Discovery | 24 | 8 | 1 | 33% |
 | Reference | 59 | 17 | 4 | 29% |
-| **Total** | **934** | **347** | **35** | **37%** |
+| **Total** | **936** | **347** | **35** | **37%** |
