@@ -1,7 +1,7 @@
 # Evaluation: beta9
 
 **Repo:** [beam-cloud/beta9](https://github.com/beam-cloud/beta9)
-**Stars:** ~1,670 | **Last updated:** 2026-06-20 | **License:** AGPL-3.0
+**Stars:** ~1,670 | **Last updated:** 2026-06-20 | **License:** AGPL-3.0 | ⚠️ repo gone (404 as of 2026-12-03, no successor evident)
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
 **Last triaged:** 2026-08-04  <!-- triaged: bulk -->
 **Dev loop stage:** Implement (serverless execution / sandboxes)
@@ -76,4 +76,4 @@ _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutler
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [beta9](https://github.com/beam-cloud/beta9) | platform | Open-source serverless runtime for AI workloads (AGPL-3.0, by Beam) — Pythonic deploy/scale with sub-second container builds, fan-out to 100s of containers, scale-to-zero, webhooks, scheduled jobs, and sandboxes for running AI-generated code | Need fast, isolated, scalable execution for agent/AI workloads (incl. running untrusted generated code) without managing infra | daytona, agent-sandbox, cua, modal (ext.) |
+| [beta9](https://github.com/beam-cloud/beta9) | platform | ⚠️ repo gone — 404 as of 2026-12-03, no successor evident; open-source serverless runtime for AI workloads (AGPL-3.0, by Beam) — Pythonic deploy/scale with sub-second container builds, fan-out to 100s of containers, scale-to-zero, webhooks, scheduled jobs, and sandboxes for running AI-generated code | Need fast, isolated, scalable execution for agent/AI workloads (incl. running untrusted generated code) without managing infra | daytona, agent-sandbox, cua, modal (ext.) |

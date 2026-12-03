@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 936 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 938 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -100,6 +100,7 @@ All 936 tools from CATALOG.md with dev loop stage, automation capability, pricin
 
 | Tool | Type | Auto | Free | Evaluated | Evidence |
 |------|------|------|------|------|------|
+| cospan | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | stalemap | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | agency-agents | harness | | ✓ | SKIP | REVIEW |
 | sol-skill | skill | ✓ | ✓ | SKIP | SOURCE-ONLY |
@@ -530,7 +531,7 @@ All 936 tools from CATALOG.md with dev loop stage, automation capability, pricin
 |------|------|------|------|------|------|
 | bernstein | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | claude-code-action | tool | ✓ | ✓ | ADOPT | RUN |
-| worktrunk | tool | | $ | discovery-log | REVIEW |
+| worktrunk | tool | | ✓ | discovery-log | REVIEW |
 | gitbutler | tool | ✓ | ✓ | CONDITIONAL | RUN |
 | no-negative-echo | skill | | ✓ | discovery-log | SOURCE-ONLY |
 
@@ -609,6 +610,7 @@ All 936 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | giskard-oss | tool | ✓ | ✓ | discovery-log | REVIEW |
 | opik | platform | ✓ | ✓ | discovery-log | REVIEW |
 | Tracely | platform | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| coding.sh | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | agentplay | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | agent-governance-toolkit | framework | ✓ | ✓ | discovery-log | REVIEW |
 | decern | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1021,15 +1023,15 @@ All 936 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 82 | 35 | 6 | 43% |
-| Implement | 281 | 123 | 4 | 44% |
+| Implement | 282 | 123 | 4 | 44% |
 | Verify | 35 | 14 | 2 | 40% |
 | Review | 97 | 28 | 3 | 29% |
 | Ship | 5 | 2 | 1 | 40% |
 | Reflect | 10 | 5 | 3 | 50% |
-| Outer Loop | 83 | 22 | 3 | 27% |
+| Outer Loop | 84 | 22 | 3 | 26% |
 | Skills & Plugins | 123 | 42 | 4 | 34% |
 | Memory & Context | 80 | 31 | 2 | 39% |
 | MCP Servers | 57 | 20 | 2 | 35% |
 | Research & Discovery | 24 | 8 | 1 | 33% |
 | Reference | 59 | 17 | 4 | 29% |
-| **Total** | **936** | **347** | **35** | **37%** |
+| **Total** | **938** | **347** | **35** | **37%** |

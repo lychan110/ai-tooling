@@ -1,8 +1,8 @@
 # Next evals — a banded promotion queue
 
-The 589 `discovery-log` leads, **derived** (not hand-maintained) from data already in the repo plus `repo-metadata.json`. Regenerate with `uv run triage.py`; do not edit between the markers.
+The 591 `discovery-log` leads, **derived** (not hand-maintained) from data already in the repo plus `repo-metadata.json`. Regenerate with `uv run triage.py`; do not edit between the markers.
 
-Leads are grouped into **bands**, not a single ranked list. Within a band the order is `2*overlap_pressure + stage_gap_weight + evidence_bonus` (see `next-evals.py`), but that score has only 103 distinct values across these 589 leads (253 have zero overlap pressure; largest tie: 47) — enough to pick a head, not to rank a tail. In the score-based bands (`P2`/`P3`) a lead stamped `**Last triaged:**` sinks within its band so each pass surfaces un-examined ones. **The structural bands do not work that way**: `P1`/`P4`/`P5` hold a row because of a metadata fact (`archived`, a disqualifying license, `Ships inside`), so a stamp neither clears nor reorders them — a one-row structural band means the fact is still true, not that the queue is exhausted.
+Leads are grouped into **bands**, not a single ranked list. Within a band the order is `2*overlap_pressure + stage_gap_weight + evidence_bonus` (see `next-evals.py`), but that score has only 104 distinct values across these 591 leads (255 have zero overlap pressure; largest tie: 48) — enough to pick a head, not to rank a tail. In the score-based bands (`P2`/`P3`) a lead stamped `**Last triaged:**` sinks within its band so each pass surfaces un-examined ones. **The structural bands do not work that way**: `P1`/`P4`/`P5` hold a row because of a metadata fact (`archived`, a disqualifying license, `Ships inside`), so a stamp neither clears nor reorders them — a one-row structural band means the fact is still true, not that the queue is exhausted.
 
 **Eliminate-only.** Outside `P0 measure`, an unattended agent may SKIP a lead or leave it at `discovery-log`; it may never write ADOPT/KEEP/CONDITIONAL. A false SKIP is cheap and reversible; a false ADOPT poisons STACK. Detector Q gates this.
 
@@ -10,8 +10,8 @@ Leads are grouped into **bands**, not a single ranked list. Within a band the or
 |------|------------|-------|-----------------------|
 | **P0 measure** | score-ranked head | 25 | human or `eval-runner` only — the one band that may reach ADOPT |
 | **P1 successor-check** | `archived == true` | 0 | repoint the link to a successor, or SKIP "archived, no successor" |
-| **P2 challenger** | overlaps a tool already in STACK | 168 | SKIP "redundant with `<incumbent>`", or leave at discovery-log |
-| **P3 backlog** | everything else | 391 | leave; stamp `**Last triaged:**` only |
+| **P2 challenger** | overlaps a tool already in STACK | 169 | SKIP "redundant with `<incumbent>`", or leave at discovery-log |
+| **P3 backlog** | everything else | 392 | leave; stamp `**Last triaged:**` only |
 | **P4 mechanical-skip** | vendored Type under a disqualifying license | 0 | SKIP — zero judgement |
 | **P5 ships-inside** | the row declares a `Ships inside` container (#343) | 5 | settle the container, or SKIP "ships inside `<container>`" — never an independent lead |
 
@@ -25,13 +25,13 @@ _human or `eval-runner` only — the one band that may reach ADOPT._
 |------|-------|-------|-----|---------|
 | supermemory | Memory & Context | 34.1 | pressure 13, gap 6.1 | `/evaluate-tool supermemory` |
 | sandcastle | Implement | 33.6 | pressure 13, gap 5.6 | `/evaluate-tool sandcastle` |
-| opik | Outer Loop | 33.3 | pressure 12, gap 7.3 | `/evaluate-tool opik` |
+| opik | Outer Loop | 33.4 | pressure 12, gap 7.4 | `/evaluate-tool opik` |
 | MemOS | Memory & Context | 32.1 | pressure 12, gap 6.1 | `/evaluate-tool MemOS` |
 | OpenSpec | Plan | 29.7 | pressure 11, gap 5.7 | `/evaluate-tool OpenSpec` |
 | awesome-agent-skills | Reference | 29.1 | pressure 10, gap 7.1 | `/evaluate-tool awesome-agent-skills` |
 | awesome-agent-skills (libukai) | Reference | 29.1 | pressure 10, gap 7.1 | `/evaluate-tool awesome-agent-skills (libukai)` |
 | vet | Review | 49.1 | pressure 20, gap 7.1 | `/evaluate-tool vet` |
-| orca | Implement | 45.6 | pressure 19, gap 5.6 | `/evaluate-tool orca` |
+| orca | Implement | 47.6 | pressure 20, gap 5.6 | `/evaluate-tool orca` |
 | aider | Implement | 41.6 | pressure 18, gap 5.6 | `/evaluate-tool aider` |
 | gastown | Implement | 39.6 | pressure 16, gap 5.6 | `/evaluate-tool gastown` |
 | OpenHands | Implement | 37.6 | pressure 15, gap 5.6 | `/evaluate-tool OpenHands` |
@@ -57,47 +57,47 @@ _Fact-driven: a row leaves when `archived` clears or its successor is linked. A 
 
 _(none)_
 
-## P2 challenger — 168 leads
+## P2 challenger — 169 leads
 
 _SKIP "redundant with `<incumbent>`", or leave at discovery-log._
 
-_Listing 12 of 168 — rerun `uv run triage.py` and read the source for the tail (no silent cap)._
+_Listing 12 of 169 — rerun `uv run triage.py` and read the source for the tail (no silent cap)._
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
+| cospan | Implement | 5.6 | challenges claude-squad · pressure 0, gap 5.6 | `/triage-lead cospan` |
 | gstack | Implement | 25.6 | challenges GSD · pressure 9, gap 5.6 | `/triage-lead gstack` |
+| agentsview | Outer Loop | 25.4 | challenges abtop · pressure 8, gap 7.4 | `/triage-lead agentsview` |
 | memU | Memory & Context | 24.1 | challenges claude-mem · pressure 9, gap 6.1 | `/triage-lead memU` |
 | compound-engineering | Implement | 23.6 | challenges GSD · pressure 8, gap 5.6 | `/triage-lead compound-engineering` |
-| agentsview | Outer Loop | 23.3 | challenges abtop · pressure 7, gap 7.3 | `/triage-lead agentsview` |
 | strands-agents (harness-sdk) | Implement | 21.6 | challenges fastmcp · pressure 7, gap 5.6 | `/triage-lead strands-agents (harness-sdk)` |
-| roundtable | Outer Loop | 21.3 | challenges abtop · pressure 7, gap 7.3 | `/triage-lead roundtable` |
-| garak | Outer Loop | 21.3 | challenges SkillSpector · pressure 6, gap 7.3 | `/triage-lead garak` |
+| roundtable | Outer Loop | 21.4 | challenges abtop · pressure 7, gap 7.4 | `/triage-lead roundtable` |
+| garak | Outer Loop | 21.4 | challenges SkillSpector · pressure 6, gap 7.4 | `/triage-lead garak` |
 | skill-scanner | Review | 21.1 | challenges SkillSpector · pressure 7, gap 7.1 | `/triage-lead skill-scanner` |
 | agnix | Review | 21.1 | challenges SkillSpector · pressure 6, gap 7.1 | `/triage-lead agnix` |
 | Skill_Seekers | Skills & Plugins | 20.6 | challenges skill-creator · pressure 6, gap 6.6 | `/triage-lead Skill_Seekers` |
 | HolyClaude | Implement | 19.6 | challenges claude-squad · pressure 6, gap 5.6 | `/triage-lead HolyClaude` |
-| weave | Implement | 19.6 | challenges resolving-merge-conflicts · pressure 6, gap 5.6 | `/triage-lead weave` |
 
-## P3 backlog — 391 leads
+## P3 backlog — 392 leads
 
 _leave; stamp `**Last triaged:**` only._
 
-_Listing 12 of 391 — rerun `uv run triage.py` and read the source for the tail (no silent cap)._
+_Listing 12 of 392 — rerun `uv run triage.py` and read the source for the tail (no silent cap)._
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
+| coding.sh | Outer Loop | 7.4 | pressure 0, gap 7.4 | `/triage-lead coding.sh` |
 | CLIProxyAPI | Implement | 25.6 | pressure 10, gap 5.6 | `/triage-lead CLIProxyAPI` |
 | claude-code-router | Implement | 25.6 | pressure 9, gap 5.6 | `/triage-lead claude-code-router` |
 | qwen-code | Implement | 25.6 | pressure 9, gap 5.6 | `/triage-lead qwen-code` |
 | gemini-cli | Implement | 23.6 | pressure 8, gap 5.6 | `/triage-lead gemini-cli` |
-| NeMo-Guardrails | Outer Loop | 23.3 | pressure 8, gap 7.3 | `/triage-lead NeMo-Guardrails` |
+| NeMo-Guardrails | Outer Loop | 23.4 | pressure 8, gap 7.4 | `/triage-lead NeMo-Guardrails` |
 | ag-ui | Reference | 23.1 | pressure 7, gap 7.1 | `/triage-lead ag-ui` |
 | awesome-claude-skills (Composio) | Reference | 23.1 | pressure 7, gap 7.1 | `/triage-lead awesome-claude-skills (Composio)` |
 | buildwithclaude | Reference | 23.1 | pressure 7, gap 7.1 | `/triage-lead buildwithclaude` |
 | slidev | Skills & Plugins | 22.6 | pressure 7, gap 6.6 | `/triage-lead slidev` |
 | ccpm | Plan | 21.7 | pressure 7, gap 5.7 | `/triage-lead ccpm` |
 | fast-agent | Implement | 21.6 | pressure 7, gap 5.6 | `/triage-lead fast-agent` |
-| Helicone | Outer Loop | 21.3 | pressure 6, gap 7.3 | `/triage-lead Helicone` |
 
 ## P4 mechanical-skip — 0 leads
 

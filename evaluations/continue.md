@@ -2,7 +2,7 @@
 
 **Repo:** [continuedev/continue](https://github.com/continuedev/continue)
 **Stars:** 34,771 | **Last updated:** 2026-07-10 (pushed) | **License:** Apache-2.0
-**Last verified:** 2026-08-03
+**Last verified:** 2026-08-03 | ⚠️ discontinued upstream (2026) - repo is read-only after the final 2.0.0 release
 **Last triaged:** 2026-08-05  <!-- triaged: bulk -->
 **Dev loop stage:** Implement
 **Layer:** Tooling

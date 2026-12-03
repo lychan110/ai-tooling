@@ -1,7 +1,7 @@
 # Evaluation: worktrunk
 
 **Repo:** [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk)
-**Stars:** 5,495 | **Last updated:** 2026-06-17 | **License:** proprietary
+**Stars:** 12,909 | **Last updated:** 2026-12-03 | **License:** Apache-2.0
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
 **Last triaged:** 2026-09-04  <!-- triaged: bulk -->
 **Dev loop stage:** Implement
@@ -77,6 +77,8 @@ which makes this a watch rather than a queue item.
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
 
 **Re-triaged 2026-09-04 by the P3 backlog band (daily discovery pass):** no change — still proprietary-licensed with no catalogued incumbent to be redundant with; the watch-for-an-OSS-alternative posture from the prior pass still holds, and this pass found none.
+
+**Re-triaged 2026-12-03 (discovery pass):** the licence fact this row rested on is refuted. GitHub now reports `Apache-2.0` (verified at source on the repo API), not proprietary; the 2026-09-04 note above is superseded. Header, prose and COMPARISON free-cell corrected. The verdict stays `discovery-log` — promotion still needs a hands-on run, which this lane does not own.
 
 ## Catalog entry
 
