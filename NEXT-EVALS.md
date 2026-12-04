@@ -65,7 +65,6 @@ _Listing 12 of 169 — rerun `uv run triage.py` and read the source for the tail
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
-| cospan | Implement | 5.6 | challenges claude-squad · pressure 0, gap 5.6 | `/triage-lead cospan` |
 | gstack | Implement | 25.6 | challenges GSD · pressure 9, gap 5.6 | `/triage-lead gstack` |
 | agentsview | Outer Loop | 25.4 | challenges abtop · pressure 8, gap 7.4 | `/triage-lead agentsview` |
 | memU | Memory & Context | 24.1 | challenges claude-mem · pressure 9, gap 6.1 | `/triage-lead memU` |
@@ -77,6 +76,7 @@ _Listing 12 of 169 — rerun `uv run triage.py` and read the source for the tail
 | agnix | Review | 21.1 | challenges SkillSpector · pressure 6, gap 7.1 | `/triage-lead agnix` |
 | Skill_Seekers | Skills & Plugins | 20.6 | challenges skill-creator · pressure 6, gap 6.6 | `/triage-lead Skill_Seekers` |
 | HolyClaude | Implement | 19.6 | challenges claude-squad · pressure 6, gap 5.6 | `/triage-lead HolyClaude` |
+| weave | Implement | 19.6 | challenges resolving-merge-conflicts · pressure 6, gap 5.6 | `/triage-lead weave` |
 
 ## P3 backlog — 392 leads
 
@@ -86,7 +86,6 @@ _Listing 12 of 392 — rerun `uv run triage.py` and read the source for the tail
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
-| coding.sh | Outer Loop | 7.4 | pressure 0, gap 7.4 | `/triage-lead coding.sh` |
 | CLIProxyAPI | Implement | 25.6 | pressure 10, gap 5.6 | `/triage-lead CLIProxyAPI` |
 | claude-code-router | Implement | 25.6 | pressure 9, gap 5.6 | `/triage-lead claude-code-router` |
 | qwen-code | Implement | 25.6 | pressure 9, gap 5.6 | `/triage-lead qwen-code` |
@@ -98,6 +97,7 @@ _Listing 12 of 392 — rerun `uv run triage.py` and read the source for the tail
 | slidev | Skills & Plugins | 22.6 | pressure 7, gap 6.6 | `/triage-lead slidev` |
 | ccpm | Plan | 21.7 | pressure 7, gap 5.7 | `/triage-lead ccpm` |
 | fast-agent | Implement | 21.6 | pressure 7, gap 5.6 | `/triage-lead fast-agent` |
+| Helicone | Outer Loop | 21.4 | pressure 6, gap 7.4 | `/triage-lead Helicone` |
 
 ## P4 mechanical-skip — 0 leads
 
