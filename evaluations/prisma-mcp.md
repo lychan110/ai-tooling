@@ -76,6 +76,17 @@ Use when your project uses Prisma ORM. The local MCP server is well-designed for
 
 _Headline demoted from `CONDITIONAL` to `discovery-log` (2026-08-07, #433). ADR-0005 grants that word to a tool we exercised (`Evidence` MEASURED/RUN) or one carrying a real `adopt-if:` gate; this is a `REVIEW` read with neither, so the conditional-sounding prose above is a **tentative** read rather than a verdict (detectors T and AB). The row it belongs to reads `discovery-log` and now resolves here — before #433 it resolved to a stub, so the disagreement was invisible to detector D. Nothing about the tool changed; only the claim this file was entitled to make about it._
 
+## Experiment design
+
+Two arms, one throwaway scenario.
+
+- **Arm A (with `prisma-mcp`):** `npx prisma mcp` against a fresh SQLite project (`prisma init --datasource-provider sqlite`), then ask an agent to "add a `tags` field to `Post` and migrate the dev database." Record the tool calls it makes, whether the migration succeeds, and whether it reports a destructive operation before running it.
+- **Arm B (without it):** the same prompt with the MCP server absent — the agent works through `npx prisma` CLI calls in Bash.
+
+Pass conditions: (1) both arms reach `prisma migrate dev` with a working schema; (2) Arm A's extra value, if any, is visible in *fewer* round trips or in an explicit destructive-operation warning; (3) delete one existing column in each arm and check whether the agent is told the operation is destructive before it runs.
+
+This was **not run** in this (unattended triage) pass. It is P0 work: a real oracle needs a throwaway database and an installed agent harness, and an unattended lane is eliminate-only, so the row stays a lead until `eval-runner` executes it. Compare against `mcp-toolbox`, whose eval already names Prisma and Supabase as the smaller lift for a single local database.
+
 ## Triage note
 
 **From `prisma.md`, merged 2026-08-07 (#433).** A second bulk pass wrote a placeholder for this tool beside this file, believing none existed; its reasoning is preserved here verbatim.
@@ -100,6 +111,8 @@ ORM or a narrower MCP path is a catalog-shape decision rather than a verdict.
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
 
 **Re-triaged 2026-08-30 by the P5 ships-inside band ([#567](https://github.com/mattbutlerengineering/ai-tooling/issues/567)):** no change. `prisma/prisma` (the ★46.9K ORM this row's `Ships inside` cell names) is not itself a candidate catalog row — it's an ORM, not AI-dev tooling — so "settle the container" has no target here; that is the unfixable shape #405/#431 already name for this row. Left at `discovery-log`.
+
+**Re-triaged 2026-12-05 by the P5 ships-inside band:** no change — the container is still unsettled — `Ships inside` names `prisma/prisma` (CATALOG.md), which has no row of its own in COMPARISON.md, so there is no container verdict to inherit and `triage.py` keeps listing the row. Left at `discovery-log`; this row is a component, not an independent lead, and settling its container is not this lane's call.
 
 ## Catalog entry
 

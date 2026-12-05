@@ -108,6 +108,8 @@ _Triaged 2026-08-04 by the P2 challenger band ([#263](https://github.com/mattbut
 
 **Re-triaged 2026-09-05 by the P5 ships-inside band:** no change — `github/awesome-copilot` is still `discovery-log` (its own eval declines a mechanical redundancy SKIP: a maintained, official 37K-star community library is a different kind of artifact than a single skill pack). Left at `discovery-log`.
 
+**Re-triaged 2026-12-05 by the P5 ships-inside band:** no change — the container is still unsettled — `github/awesome-copilot` reads `discovery-log` in COMPARISON.md. Left at `discovery-log`; this row is a component, not an independent lead, and settling its container is not this lane's call.
+
 ## Catalog entry
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |

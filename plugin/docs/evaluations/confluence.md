@@ -107,6 +107,8 @@ _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutler
 
 The catalog lists `confluence` and `jira` as two separate MCP-server rows. Both are **the same upstream repo** — `sooperset/mcp-atlassian`, a single combined Confluence + Jira server (72 tools total). They are two product facets of one install, not two independent tools. A future catalog edit should link both rows to `sooperset/mcp-atlassian` and note in each "Overlaps with" column that they share one binary (install one, get both). The existing complementary overlaps (`confluence` ↔ `gentleman-book-mcp`: team wiki vs. architecture book) remain valid and are orthogonal to this consolidation.
 
+**Re-triaged 2026-12-05 by the P5 ships-inside band:** no change — the container is still unsettled — `sooperset/mcp-atlassian` reads `discovery-log` in COMPARISON.md (the same repo as sibling row `jira`). Left at `discovery-log`; this row is a component, not an independent lead, and settling its container is not this lane's call.
+
 ## Catalog entry
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |

@@ -91,6 +91,8 @@ _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutler
 
 **Re-triaged 2026-09-05 by the P5 ships-inside band:** no change — `sooperset/mcp-atlassian` is still `discovery-log` (its own eval leaves it deliberately unsettled: a maintained, official-ish umbrella server worth a real look, not a mechanical disposition). Left at `discovery-log`.
 
+**Re-triaged 2026-12-05 by the P5 ships-inside band:** no change — the container is still unsettled — `sooperset/mcp-atlassian` reads `discovery-log` in COMPARISON.md. Left at `discovery-log`; this row is a component, not an independent lead, and settling its container is not this lane's call.
+
 ## Catalog entry
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
