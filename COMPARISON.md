@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 938 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 939 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -120,6 +120,7 @@ All 938 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | agent-link | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | reason-network | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | aster | harness | | ✓ | SKIP | SOURCE-ONLY |
+| FreeHand | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | caveman | skill | | ✓ | ADOPT | MEASURED |
 | tldr | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | cherry-studio | platform | | ✓ | SKIP | REVIEW |
@@ -1023,7 +1024,7 @@ All 938 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 82 | 35 | 6 | 43% |
-| Implement | 282 | 123 | 4 | 44% |
+| Implement | 283 | 123 | 4 | 43% |
 | Verify | 35 | 14 | 2 | 40% |
 | Review | 97 | 28 | 3 | 29% |
 | Ship | 5 | 2 | 1 | 40% |
@@ -1034,4 +1035,4 @@ All 938 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | MCP Servers | 57 | 20 | 2 | 35% |
 | Research & Discovery | 24 | 8 | 1 | 33% |
 | Reference | 59 | 17 | 4 | 29% |
-| **Total** | **938** | **347** | **35** | **37%** |
+| **Total** | **939** | **347** | **35** | **37%** |

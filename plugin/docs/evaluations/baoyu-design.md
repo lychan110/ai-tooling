@@ -3,6 +3,7 @@
 **Repo:** [JimLiu/baoyu-design](https://github.com/JimLiu/baoyu-design)
 **Stars:** 1,622 | **Last updated:** 2026-06-19 (pushed; created 2026-06-07) | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
+<!-- 2026-12-05: repo renamed upstream — `JimLiu/baoyu-design` now 301s to `openartifactsai/open-artifacts` (Apache-2.0, ★1,018, created 2026-11-17). Recorded, not repointed: a repoint rewrites the repo-metadata key and the eval mirrors in lockstep (issue #22, MOVED class decision). -->
 **Last triaged:** 2026-08-04  <!-- triaged: bulk -->
 **Dev loop stage:** Plan / Implement on the *design* track — it drives a clarify → context → produce-HTML → preview → verify loop that yields UI mockups, prototypes, decks, and wireframes before (or instead of) production code. Outer-loop-adjacent for pitch/deck artifacts.
 **Layer:** Process + Tooling — the design methodology is markdown (`SKILL.md` + `system-prompt.md` + built-in skills), but it ships a real **67-file Node/TypeScript toolchain** (PPTX pipeline, offline Figma `.fig` decoder, design-system compiler/checker) that executes.

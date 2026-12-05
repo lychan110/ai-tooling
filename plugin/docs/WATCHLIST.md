@@ -28,7 +28,7 @@ Candidates the [STACK.md](STACK.md) prose flags for a hands-on eval before any p
 | [brooks-lint](https://github.com/hyhmrright/brooks-lint) | flagged for a hands-on eval |
 
 <!-- WATCHLIST:STALE:START -->
-## 3. Stale / undated evals (218 stale)
+## 3. Stale / undated evals (220 stale)
 
 A point-in-time eval rots. The staleness sweep flags evals whose `**Last verified:**` date is older than its category threshold. This section is a **report**, refreshed by `make fix` — it is the one part of this page derived from today's date rather than from file content, so `watchlist.py --check` does not gate on it. Ages are not printed; only the crossing matters.
 
@@ -110,6 +110,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | eve | harness | 2026-08-04 | 120 |
 | exa-mcp-server | MCP server | 2026-06-22 | 120 |
 | fabric | framework | 2026-06-22 | 120 |
+| facet | MCP server | 2026-08-06 | 120 |
 | fal-ai-mcp-server | MCP server | 2026-06-22 | 120 |
 | fast-agent | framework | 2026-06-22 | 120 |
 | fastapi-mcp | framework | 2026-06-22 | 120 |
@@ -169,6 +170,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | mcp-toolbox | MCP server | 2026-06-22 | 120 |
 | mcp-ui | framework | 2026-08-04 | 120 |
 | mcp-use | framework | 2026-06-22 | 120 |
+| mcp-vision-bridge | MCP server | 2026-08-06 | 120 |
 | memind | platform | 2026-06-22 | 120 |
 | memori | platform | 2026-06-22 | 120 |
 | memos | platform | 2026-06-22 | 120 |
