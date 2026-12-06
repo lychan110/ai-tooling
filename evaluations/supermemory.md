@@ -2,7 +2,7 @@
 
 **Repo:** [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory)
 **Stars:** 27,206 | **Last updated:** 2026-06-19 (pushed) | **License:** MIT | **Packages:** npm `supermemory`, PyPI `supermemory`
-**Last verified:** 2026-11-29  <!-- re-checked this run: SDK-probe + env re-check confirm still not runnable here. No `docker` binary on this Windows host and no SUPERMEMORY_API_KEY; the PyPI `supermemory` client refuses to run any call without a key, and self-hosting needs the docker-compose stack. Source-grounded review only. -->
+**Last verified:** 2026-12-06  <!-- re-checked this run: SDK-probe + env re-check confirm still not runnable here. No `docker`/`podman` binary and no WSL distro on this Windows host, no SUPERMEMORY_API_KEY; self-hosting needs the docker-compose stack, and the PyPI `supermemory` client (5.0.1) is a pure HTTP shim that fails closed without a reachable server. Source-grounded review only. -->
 **Dev loop stage:** Memory & Context (cross-cutting — persistent memory + context layer for AI apps and agents)
 **Layer:** Infrastructure (memory/context engine + hosted app; cloud API or fully self-hostable)
 
@@ -28,20 +28,24 @@ It ships TS + Python SDKs, a hosted dashboard/console, and a documented self-hos
 
 **Source-grounded inspection — not installed-as-a-service, not run.** The engine was not exercised: no memory store started, no benchmark reproduced. Claims (including the #1 benchmark positioning and the ~50ms profile latency) come from the repository's README and metadata, not observed engine behavior.
 
-**Environment re-check (2026-11-29, this run):** self-hosting supermemory means the documented docker-compose stack (Postgres/pgvector, Redis, the Node engine). There is **no `docker` binary on this Windows host** (`command -v docker` → not found; no Podman either), so the stack cannot be brought up here. The PyPI client SDK resolves and installs (`uv pip install supermemory` → 5.0.1), and its surface was probed directly: `supermemory.Client.__init__` takes `api_key` / `base_url` / `http_client`, i.e. it is a pure HTTP client, not a memory store. Calling it with no endpoint configured fails closed:
+**Environment re-check (2026-12-06, this run):** self-hosting supermemory means the documented docker-compose stack (Postgres/pgvector, Redis, the Node engine). This host has **no container runtime**: `command -v docker` and `command -v podman` both return nothing, `docker-compose` is absent, and `wsl --status` reports *"Windows Subsystem for Linux is not installed"* — so the docker-under-WSL escape hatch is closed too. The stack cannot be brought up here.
+
+The PyPI client SDK resolves and installs (`uv pip install supermemory` → **5.0.1**). Its surface was probed directly this run: `Supermemory(*, api_key=None, base_url=None, timeout=…, max_retries=2, http_client=None, …)` — a pure HTTP client, not a memory store. The call surface is `add / search / profile / profiles / memories / documents / connectors / namespaces / content_management …`, and `add(namespace, content=…)` is the write path. Pointed at a non-existent server the client fails at the transport layer, which is the exact shape of the blocker:
 
 ```
-SM_API_KEY set: False
-CALL FAILED: SupermemoryError  The api_key client option must be set either by passing api_key
-  to the client or by setting the SUPERMEMORY_API_KEY environment variable
+VERSION: 5.0.1
+API_KEY_ENV_SET: False
+CALL_FAILED:  TypeError  Supermemory.add() missing 1 required positional argument: 'namespace'
+ADD_FAILED:   APIConnectionError  Connection error.   # base_url=http://127.0.0.1:1
 ```
 
-So the SDK cannot stand in for the engine: it needs a running instance and an API key, neither available on this box. No hands-on run was possible, so this stays a source-grounded review and the verdict remains `discovery-log`.
+So the SDK cannot stand in for the engine: every useful call requires a *running* supermemory instance plus an API key, and neither exists on this box. No hands-on run was possible, so this stays a source-grounded review and the verdict remains `discovery-log`.
 
 ```bash
-gh api repos/supermemoryai/supermemory --jq '{stars,license:.license.spdx_id,pushed:.pushed_at}'   # 27.2K, MIT
-command -v docker   # → not found (no self-host path on this host)
-uv pip install supermemory && python probe.py   # client imports; Client(api_key, base_url) is HTTP-only
+command -v docker; command -v podman; command -v docker-compose   # all → not found
+wsl --status                                                      # → "WSL is not installed"
+uv pip install supermemory                                        # → 5.0.1
+python probe.py                                                   # client builds; add() → APIConnectionError with no server
 ```
 
 ## What worked
