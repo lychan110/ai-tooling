@@ -65,6 +65,13 @@ Reviewed `html2pptx.md` — it covers text rules, shape styling, icon and gradie
 
 _Superseded the review-based read below on 2026-07-09 (bulk license triage, P4 mechanical-skip). The read was never wrong about the tool's quality — the licence, not the craft, is disqualifying._
 
+**Archived upstream (2026-12-08).** `repo-metadata.json` (fetched 2026-12-07) marks
+`igorwarzocha/opencode-workflows` `archived: true`, last push 2026-02-04 — the catalog row has
+disclosed it; the verdict above, written on the licence, did not. `resolved_name` is
+`IgorWarzocha/Opencode-Workflows`, a case-only rename of the same repository, so there is no
+successor to repoint the link to and none is asserted here. The verdict is unchanged: the licence
+bar alone disqualifies a vendored skill, and an archived repo cannot lift it.
+
 **CONDITIONAL**
 
 Use when you need precise pixel-accurate PowerPoint output: brand-compliant decks, data-heavy slides with charts, template-driven generation at scale. The HTML → playwright → PPTX approach is genuinely correct — it solves PPTX layout control better than any alternative in the catalog. Not the right tool when you want AI to design and write the slides from a document or prompt; use wowerpoint for that. Requires real environment setup and HTML authoring discipline — the learning curve is real, but the ceiling is high.

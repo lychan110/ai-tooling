@@ -65,6 +65,13 @@ alone would decide it; together with the redundancy they settle it.
 
 Re-open for a team with shared project memory to curate, where the review workflow is the point.
 
+**Archived upstream (2026-12-08).** `repo-metadata.json` (fetched 2026-12-07) marks
+`campfirein/byterover-cli` `archived: true`, last push 2026-06-17 — the same frozen state the
+review read in June. `resolved_name` is the repo itself, so there is no successor to repoint the
+link to and none is asserted here. This does not change the verdict, which was already SKIP on
+redundancy with `claude-mem`; it closes the P1 successor-check the archival flag opened, where a
+read-only repo cannot become adoptable whatever a future team-memory need looks like.
+
 _Triaged 2026-08-04 by the P2 challenger band ([#264](https://github.com/mattbutlerengineering/ai-tooling/issues/264))._
 
 ## Catalog entry
