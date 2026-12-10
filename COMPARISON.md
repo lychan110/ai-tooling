@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 941 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 943 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -78,6 +78,7 @@ All 941 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | carrick | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | semble | tool | ✓ | ✓ | CONDITIONAL | REVIEW |
 | jevgrep | tool | ✓ | ✓/$ | SKIP | SOURCE-ONLY |
+| nanolize | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | Understand-Anything | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | codebase-design | skill | | ✓ | SKIP | REVIEW |
 | domain-modeling | skill | | ✓ | SKIP | REVIEW |
@@ -738,6 +739,7 @@ All 941 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | typescript-mcp-server-generator | skill | | ✓ | discovery-log | REVIEW |
 | attention-control | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | open-steps | skill | | ✓ | discovery-log | SOURCE-ONLY |
+| SeniorMode | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | ui-ux-pro-max | skill | | ✓ | discovery-log | REVIEW |
 | open-claude-design | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | super-prototyping | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1025,16 +1027,16 @@ All 941 tools from CATALOG.md with dev loop stage, automation capability, pricin
 
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
-| Plan | 82 | 35 | 6 | 43% |
+| Plan | 83 | 35 | 6 | 42% |
 | Implement | 285 | 123 | 4 | 43% |
 | Verify | 35 | 14 | 2 | 40% |
 | Review | 97 | 28 | 3 | 29% |
 | Ship | 5 | 2 | 1 | 40% |
 | Reflect | 10 | 5 | 3 | 50% |
 | Outer Loop | 84 | 22 | 3 | 26% |
-| Skills & Plugins | 123 | 42 | 4 | 34% |
+| Skills & Plugins | 124 | 42 | 4 | 34% |
 | Memory & Context | 80 | 31 | 2 | 39% |
 | MCP Servers | 57 | 20 | 2 | 35% |
 | Research & Discovery | 24 | 8 | 1 | 33% |
 | Reference | 59 | 17 | 4 | 29% |
-| **Total** | **941** | **347** | **35** | **37%** |
+| **Total** | **943** | **347** | **35** | **37%** |
