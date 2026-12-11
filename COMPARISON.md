@@ -266,7 +266,7 @@ All 943 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | agent-sandbox | tool | ✓ | ✓ | discovery-log | REVIEW |
 | axern | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | Wiggle | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
-| tabby | platform | ✓ | ✓ | discovery-log | REVIEW |
+| tabby | platform | ✓ | ✓ | SKIP | REVIEW |
 | Archon | platform | ✓ | ✓ | discovery-log | REVIEW |
 | sim | platform | ✓ | ✓/$ | SKIP | REVIEW |
 | haystack | framework | ✓ | ✓ | SKIP | REVIEW |
@@ -1028,7 +1028,7 @@ All 943 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 83 | 35 | 6 | 42% |
-| Implement | 285 | 123 | 4 | 43% |
+| Implement | 285 | 124 | 4 | 44% |
 | Verify | 35 | 14 | 2 | 40% |
 | Review | 97 | 28 | 3 | 29% |
 | Ship | 5 | 2 | 1 | 40% |
@@ -1039,4 +1039,4 @@ All 943 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | MCP Servers | 57 | 20 | 2 | 35% |
 | Research & Discovery | 24 | 8 | 1 | 33% |
 | Reference | 59 | 17 | 4 | 29% |
-| **Total** | **943** | **347** | **35** | **37%** |
+| **Total** | **943** | **348** | **35** | **37%** |

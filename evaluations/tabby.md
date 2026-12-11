@@ -50,13 +50,30 @@ gh api repos/TabbyML/tabby/readme --jq '.content' | base64 -d
 
 ## Verdict
 
-**discovery-log — tentative read**
+**SKIP — archived upstream; successor named, not repointed.**
 
 Adopt when privacy/compliance rules out cloud Copilot and you want self-hosted completion + chat grounded in your code, on hardware you control. Accept the model-quality tradeoff versus frontier cloud assistants, and pin the license terms for commercial use. It complements — rather than replaces — agentic coding CLIs.
 
+**Archived upstream (2026-12-11).** `repo-metadata.json` marks `tabbyml/tabby` `archived: true`
+(`resolved_name` `TabbyML/tabby`), last push 2026-06-30. GitHub's archive flag and the README's own
+`### Archived` section header agree, so the repo is closed to further commits. The successor is the
+same org's **[TabbyML/pochi](https://github.com/TabbyML/pochi)** — the active line the TABBY README
+itself points at for issue→PR agent workflows (Apache-2.0, unarchived). The link is not repointed
+here because Pochi is a different artifact: an IDE-resident agentic assistant plus tab completion,
+where this row is the self-hostable *completion + answer server*. Repointing the slug would silently
+rewrite the row's identity, and Pochi has no catalog row to point at, so the disposition is a SKIP
+with the successor named rather than a link swap. Re-open as a new lead if Pochi is catalogued.
+The verdict above is superseded for the same reason `daytona` was: the upstream was retired while
+the row sat at `discovery-log`.
+
 ## Triage note
 
-Left at `discovery-log`. ★33.8K, pushed 2026-06-30.
+Disposed on 2026-12-11 by the `P1 successor-check` band: `repo-metadata.json` now marks
+`tabbyml/tabby` `archived: true`, which is what moved this row out of P3 into P1. Verdict set to
+`SKIP`, successor `TabbyML/pochi` named in the Verdict section above. This row was the last
+archived-but-`discovery-log` lead; the other 15 archived records were already at `SKIP`.
+
+Earlier note (2026-08-04, P3, superseded):
 
 Checked its category placement, and it is not actually in the cluster: Tabby is **self-hosted
 completion + chat**, not an agentic coding CLI. Its own eval says it "complements — rather than
