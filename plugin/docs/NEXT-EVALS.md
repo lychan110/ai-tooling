@@ -65,7 +65,6 @@ _Listing 12 of 170 — rerun `uv run triage.py` and read the source for the tail
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
-| nanolize | Plan | 5.8 | challenges serena · pressure 0, gap 5.8 | `/triage-lead nanolize` |
 | gstack | Implement | 25.6 | challenges GSD · pressure 9, gap 5.6 | `/triage-lead gstack` |
 | agentsview | Outer Loop | 25.4 | challenges abtop · pressure 8, gap 7.4 | `/triage-lead agentsview` |
 | memU | Memory & Context | 24.1 | challenges claude-mem · pressure 9, gap 6.1 | `/triage-lead memU` |
@@ -77,6 +76,7 @@ _Listing 12 of 170 — rerun `uv run triage.py` and read the source for the tail
 | skill-scanner | Review | 21.1 | challenges SkillSpector · pressure 7, gap 7.1 | `/triage-lead skill-scanner` |
 | agnix | Review | 21.1 | challenges SkillSpector · pressure 6, gap 7.1 | `/triage-lead agnix` |
 | Skill_Seekers | Skills & Plugins | 20.6 | challenges skill-creator · pressure 6, gap 6.6 | `/triage-lead Skill_Seekers` |
+| weave | Implement | 19.6 | challenges resolving-merge-conflicts · pressure 6, gap 5.6 | `/triage-lead weave` |
 
 ## P3 backlog — 395 leads
 

@@ -37,9 +37,9 @@ The five skills:
 - [WORKFLOW.md](WORKFLOW.md) — the dev loop (inner + outer), tools per stage, quality signals, adoption guide
 - [CATALOG.md](CATALOG.md) — flat inventory of 943 tools with definitions, problem statements, and overlap markers
 - [COMPARISON.md](COMPARISON.md) — all tools at a glance with evaluation status by dev loop stage
-- [STACK.md](STACK.md) — the 30 tools worth installing, distilled from 963 evaluations
+- [STACK.md](STACK.md) — the 30 tools worth installing, distilled from 964 evaluations
 - [LEARNING.md](LEARNING.md) — curated AI/AI-coding learning resources: YouTube channels, talks, and web references (passive learning, not catalogued tools)
-- [evaluations/](evaluations/) — 963 evaluation files: 355 carrying a verdict (ADOPT/KEEP/CONDITIONAL/SKIP/DEFER), 285 still at `discovery-log` — leads, not verdicts — and 323 stubs and comparison documents
+- [evaluations/](evaluations/) — 964 evaluation files: 355 carrying a verdict (ADOPT/KEEP/CONDITIONAL/SKIP/DEFER), 286 still at `discovery-log` — leads, not verdicts — and 323 stubs and comparison documents
 
 ## Integrity
 
