@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 943 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 945 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -386,6 +386,7 @@ All 943 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | governed-agent-skills | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | embedded-project-governance | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | claude-rein | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| shrink-anything | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 
 ## Verify
 
@@ -528,6 +529,7 @@ All 943 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | MergeProof | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | rseng-agent-skills | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | deedchain | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| ratchet | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 
 ## Ship
 
@@ -1028,9 +1030,9 @@ All 943 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 83 | 35 | 6 | 42% |
-| Implement | 285 | 124 | 4 | 44% |
+| Implement | 286 | 124 | 4 | 43% |
 | Verify | 35 | 14 | 2 | 40% |
-| Review | 97 | 28 | 3 | 29% |
+| Review | 98 | 28 | 3 | 29% |
 | Ship | 5 | 2 | 1 | 40% |
 | Reflect | 10 | 5 | 3 | 50% |
 | Outer Loop | 84 | 22 | 3 | 26% |
@@ -1039,4 +1041,4 @@ All 943 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | MCP Servers | 57 | 20 | 2 | 35% |
 | Research & Discovery | 24 | 8 | 1 | 33% |
 | Reference | 59 | 17 | 4 | 29% |
-| **Total** | **943** | **348** | **35** | **37%** |
+| **Total** | **945** | **348** | **35** | **37%** |
