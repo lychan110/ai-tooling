@@ -3,6 +3,7 @@
 **Repo:** [microsoft/FreeHand](https://github.com/microsoft/FreeHand)
 **Stars:** 2,429 | **Last updated:** 2026-12-05 | **License:** MIT
 **Last verified:** 2026-12-05
+**Last triaged:** 2026-12-15  <!-- triaged: bulk -->
 **Dev loop stage:** Implement
 **Layer:** Tooling
 
@@ -48,6 +49,12 @@ Every figure below is **the vendor's**, quoted as such, not measured here.
 **discovery-log — tentative read**
 
 Genuinely interesting and squarely in scope: a Microsoft Research harness arguing the mainstream prompt+tools+compaction stack under-performs for frontier models, and that shows its own working with a per-turn meter. But nothing here was run — there is no native Windows install target and the benchmark numbers are self-reported — so it stays a lead. Re-evaluate when a Linux VM or container is available to run an A/B against a first-party harness on a disclosed task set, or when native Windows support lands.
+
+**Re-triaged 2026-12-15 by the P3 backlog band:** no change — left at `discovery-log`. The
+source-grounded review above stands; the reason it is still a lead is unchanged (no native
+Windows install target on this host, and the benchmark figures are the vendor's). P3's
+rule is stamp-only, so this pass records the examination and does not re-adjudicate the
+verdict. The band's head now yields to the next un-examined backlog row.
 
 ## Catalog entry
 

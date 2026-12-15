@@ -86,11 +86,8 @@ _Listing 12 of 396 — rerun `uv run triage.py` and read the source for the tail
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
-| FreeHand | Implement | 7.7 | pressure 1, gap 5.7 | `/triage-lead FreeHand` |
 | SeniorMode | Skills & Plugins | 6.6 | pressure 0, gap 6.6 | `/triage-lead SeniorMode` |
-| hoprig | Implement | 5.7 | pressure 0, gap 5.7 | `/triage-lead hoprig` |
 | shrink-anything | Implement | 5.7 | pressure 0, gap 5.7 | `/triage-lead shrink-anything` |
-| towa | Implement | 5.7 | pressure 0, gap 5.7 | `/triage-lead towa` |
 | CLIProxyAPI | Implement | 25.7 | pressure 10, gap 5.7 | `/triage-lead CLIProxyAPI` |
 | claude-code-router | Implement | 25.7 | pressure 9, gap 5.7 | `/triage-lead claude-code-router` |
 | qwen-code | Implement | 25.7 | pressure 9, gap 5.7 | `/triage-lead qwen-code` |
@@ -98,6 +95,9 @@ _Listing 12 of 396 — rerun `uv run triage.py` and read the source for the tail
 | NeMo-Guardrails | Outer Loop | 23.4 | pressure 8, gap 7.4 | `/triage-lead NeMo-Guardrails` |
 | ag-ui | Reference | 23.1 | pressure 7, gap 7.1 | `/triage-lead ag-ui` |
 | awesome-claude-skills (Composio) | Reference | 23.1 | pressure 7, gap 7.1 | `/triage-lead awesome-claude-skills (Composio)` |
+| buildwithclaude | Reference | 23.1 | pressure 7, gap 7.1 | `/triage-lead buildwithclaude` |
+| slidev | Skills & Plugins | 22.6 | pressure 7, gap 6.6 | `/triage-lead slidev` |
+| ccpm | Plan | 21.8 | pressure 7, gap 5.8 | `/triage-lead ccpm` |
 
 ## P4 mechanical-skip — 0 leads
 

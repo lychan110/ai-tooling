@@ -3,6 +3,7 @@
 **Repo:** [allswebtech/hoprig](https://github.com/allswebtech/hoprig)
 **Stars:** 371 | **Last updated:** 2026-12-07 | **License:** Apache-2.0
 **Last verified:** 2026-12-07
+**Last triaged:** 2026-12-15  <!-- triaged: bulk -->
 **Dev loop stage:** Implement
 **Layer:** Tooling
 
@@ -47,6 +48,11 @@ Not installed. The documented install paths are `irm .../install.ps1 | iex` on W
 **discovery-log — tentative read**
 
 A well-aimed answer to dev-environment drift and usage-limit stalls, but the only install routes pipe an unverified remote script into a shell and the project is three weeks old. Needs a hands-on install on a throwaway machine before it can carry anything above a lead.
+
+**Re-triaged 2026-12-15 by the P3 backlog band:** no change — left at `discovery-log`. The
+review above stands: the unverified `curl | sh` install route on a host-modifying tool is
+still the blocking signal, and nothing was run. P3's rule is stamp-only, so this pass
+records the examination without re-adjudicating the verdict.
 
 ## Catalog entry
 

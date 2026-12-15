@@ -3,6 +3,7 @@
 **Repo:** [gfx-labs/towa](https://github.com/gfx-labs/towa)
 **Stars:** 4 | **Last updated:** 2026-12-07 | **License:** Apache-2.0
 **Last verified:** 2026-12-07
+**Last triaged:** 2026-12-15  <!-- triaged: bulk -->
 **Dev loop stage:** Implement
 **Layer:** Infrastructure
 
@@ -46,6 +47,10 @@ Not installed or executed. The repo was created 2026-11-11 and had ★4 at revie
 **discovery-log — tentative read**
 
 A clean idea — an ACP-only, no-UI harness built for many sandboxed sessions — documented well enough to install from three routes, but too new and too lightly used to say anything about how it behaves. Worth a hands-on run once an ACP client is in reach.
+
+**Re-triaged 2026-12-15 by the P3 backlog band:** no change — left at `discovery-log`. The
+review above stands (three documented install routes, thin usage record, no hands-on run).
+P3's rule is stamp-only, so this pass records the examination without re-adjudicating.
 
 ## Catalog entry
 
