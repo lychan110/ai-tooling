@@ -73,6 +73,27 @@ single class decision: repoint every row to its `resolved_name`, or decline ever
 once. The slug keys `repo-metadata.json`, so a repoint writes the destination as a new key
 and orphans the old one — that cost is why the class moves together or not at all.
 
+**The class is currently declined, and a decline leaves the row untouched.** Repointing is
+the separate, deliberate PR described above; so long as the class is declined, a `MOVED`
+finding changes **nothing** in `CATALOG.md`. Do not annotate the row as renamed on that
+reasoning — the refusing fact (`repo-metadata.json` stores every row under its current slug,
+so 28 rows rewritten by an unattended pass is a migration, not an annotation) is a statement
+about the record set, not about the tool, and it does not belong in a one-liner a reader takes
+as a description of the tool.
+
+The lane learned this the hard way. Every pass through 2026-12-14 wrote "MOVED declined as one
+class" in a comment on the drift issue and left the rows bare; the 2026-12-05 pass annotated
+`JimLiu/baoyu-design` as `⚠️ renamed — recorded not repointed, see issue #22` and never
+annotated the other 28, which made one row of a 29-row finding read differently from the rest
+for a reason no reader of `CATALOG.md` can act on. The 2026-12-17 pass stripped it back.
+
+What the lane owes the finding instead is **one comment on the issue per pass** — still
+declined, how many redirects the refreshed metadata shows, and which are new since the last
+comment — so the next sweep and the next pass read current state without the catalog carrying
+a note for a fact that no catalog edit can resolve. If repointing is ever taken up it is one
+PR that moves `CATALOG.md`, every `evaluations/` mirror and the `repo-metadata.json` keys
+together, and it is a human's to schedule.
+
 **`P0 measure` is nobody else's band, and that is why it needs its own job.** `NEXT-EVALS.md`
 reserves it for "a human or `eval-runner` only — the one band that may reach ADOPT", and both
 other lanes are eliminate-only: they may write `SKIP` or leave a lead at `discovery-log`,
