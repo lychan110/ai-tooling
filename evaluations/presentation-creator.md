@@ -48,6 +48,8 @@ _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutler
 
 **Re-triaged 2026-12-05 by the P5 ships-inside band:** no change — the container is still unsettled — `getsentry/skills` reads `discovery-log` in COMPARISON.md. Left at `discovery-log`; this row is a component, not an independent lead, and settling its container is not this lane's call.
 
+**Re-triaged 2026-12-18 by the P5 ships-inside band:** no change — `getsentry/skills` is still `discovery-log`. Left at `discovery-log`.
+
 ## Catalog entry
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |

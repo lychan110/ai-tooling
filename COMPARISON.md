@@ -123,7 +123,7 @@ All 947 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | aster | harness | | ✓ | SKIP | SOURCE-ONLY |
 | FreeHand | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | towa | harness | | ✓ | discovery-log | SOURCE-ONLY |
-| SakanaCode | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| SakanaCode | harness | ✓ | ✓ | discovery-log | REVIEW |
 | caveman | skill | | ✓ | ADOPT | MEASURED |
 | tldr | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | cherry-studio | platform | | ✓ | SKIP | REVIEW |
@@ -470,7 +470,7 @@ All 947 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | crucible | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | tdd-guard | plugin | ✓ | ✓ | CONDITIONAL | RUN |
 | zodchiy | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
-| ael | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| ael | tool | ✓ | ✓ | discovery-log | REVIEW |
 | cyclomatic-complexity-skill | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | pristine-skill | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | HERO-Anti-OverDefense | skill | | ✓ | discovery-log | SOURCE-ONLY |
