@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 947 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 949 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -124,6 +124,7 @@ All 947 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | FreeHand | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | towa | harness | | ✓ | discovery-log | SOURCE-ONLY |
 | SakanaCode | harness | ✓ | ✓ | discovery-log | REVIEW |
+| open-factory-spec | reference | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | caveman | skill | | ✓ | ADOPT | MEASURED |
 | tldr | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | cherry-studio | platform | | ✓ | SKIP | REVIEW |
@@ -144,6 +145,7 @@ All 947 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | vibe-kanban | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | hoprig | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | orca | platform | ✓ | ✓ | discovery-log | REVIEW |
+| shift | tool | ✓ | ✓ | discovery-log | REVIEW |
 | diri | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | hermes-conductor | reference | | ✓ | discovery-log | SOURCE-ONLY |
 | foreman | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1032,7 +1034,7 @@ All 947 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 83 | 35 | 6 | 42% |
-| Implement | 287 | 124 | 4 | 43% |
+| Implement | 289 | 124 | 4 | 43% |
 | Verify | 35 | 14 | 2 | 40% |
 | Review | 99 | 28 | 3 | 28% |
 | Ship | 5 | 2 | 1 | 40% |
@@ -1043,4 +1045,4 @@ All 947 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | MCP Servers | 57 | 20 | 2 | 35% |
 | Research & Discovery | 24 | 8 | 1 | 33% |
 | Reference | 59 | 17 | 4 | 29% |
-| **Total** | **947** | **348** | **35** | **37%** |
+| **Total** | **949** | **348** | **35** | **37%** |

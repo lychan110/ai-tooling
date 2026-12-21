@@ -2,7 +2,7 @@
 
 **Repo:** [slxca/opencontext](https://github.com/slxca/opencontext)
 **Stars:** 6 | **Last updated:** 2026-08-31 (pushed) | **License:** MIT
-**Last verified:** 2026-08-31
+**Last verified:** 2026-12-21 (metadata refresh — repo now archived; verdict re-read against it)  <!-- was 2026-08-31 -->
 **Last triaged:** 2026-08-31  <!-- triaged: bulk -->
 **Dev loop stage:** Memory & Context
 **Layer:** Tooling
@@ -24,3 +24,10 @@ We did **not** install or run this tool. This evaluation is source-grounded only
 **SKIP** — redundant with `claude-mem` (thedotmack/claude-mem, STACK ADOPT — persistent memory with semantic search, timeline views, and knowledge-graph management, already installed for Claude Code). opencontext is a brand-new (created 2026-08-29), 6-star, minimal MCP server offering plain persistent project context with no semantic search, timeline, or knowledge graph — a thinner version of the same "context resets between sessions" job claude-mem already covers, with no stated differentiator beyond being MCP-native. This matches the same pattern as `Perenna` and `claude-db`: a brand-new, minimal memory server with no benchmark or capability gap over the incumbent earns nothing as a second tool.
 
 _Triaged 2026-08-31 by the P2 challenger band._
+
+**The SKIP still stands, and the refresh strengthened it:** the 2026-12-21 `--maintenance`
+refresh flipped `slxca/opencontext` to archived (last push 2026-09). The verdict rested on
+redundancy with `claude-mem`, not on the repo being maintained, so it needed no revision — an
+archived repo is a worse candidate for the same job, not a different one. The CATALOG one-liner
+now carries `⚠️ this repo is archived` (detector H) so a reader is not sent to read-only code
+without warning. No licence claim was involved, so nothing here was refuted.

@@ -26,9 +26,9 @@ load from `.agents/skills/` (run `hermes skills trust` once, for Hermes).
 ## Reference Documents
 
 The plugin includes reference documents under `docs/`:
-- `CATALOG.md` — flat inventory of 947 tools across 13 categories with overlap markers
+- `CATALOG.md` — flat inventory of 949 tools across 13 categories with overlap markers
 - `WORKFLOW.md` — inner/outer dev loop stages, tools per stage, quality signals, adoption guide
-<<- `evaluations/` — 968 evaluation and comparison files
+<<- `evaluations/` — 970 evaluation and comparison files
 
 Skills reference these docs through the installer-resolved `~/.local/share/ai-tooling/docs/` path.
 
