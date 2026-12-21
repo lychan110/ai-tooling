@@ -27,6 +27,11 @@ Maintain a high-signal inventory and evaluation of AI tools, skills, agents, har
 - `plugin/docs/` is generated; `plugin/README.md` is hand-authored.
 - Run `./sync-plugin-docs.sh` after changing root docs or plugin skills.
 
+## Wiki grounding (docs/agents/)
+
+- Use `docs/agents/` as grounding before design decisions and implementation: read the decisions, constraints, and requirements pages that touch your work first.
+- When a new design or implementation changes a wiki entry (decision, constraint, or requirement), request an update to that page in the same change. One fact one home: update the page, cite it, do not duplicate the rule elsewhere.
+
 ## Supported harness
 
 opencode and Hermes both read this file as project context. Put long explanations, postmortems, detector history, and issue-specific rationale in `docs/agents/` or ADRs; enabling the Hermes harness is in `docs/agents/hermes-harness.md`.
