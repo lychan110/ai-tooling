@@ -28,7 +28,7 @@ Candidates the [STACK.md](STACK.md) prose flags for a hands-on eval before any p
 | [brooks-lint](https://github.com/hyhmrright/brooks-lint) | flagged for a hands-on eval |
 
 <!-- WATCHLIST:STALE:START -->
-## 3. Stale / undated evals (459 stale)
+## 3. Stale / undated evals (467 stale)
 
 A point-in-time eval rots. The staleness sweep flags evals whose `**Last verified:**` date is older than its category threshold. This section is a **report**, refreshed by `make fix` — it is the one part of this page derived from today's date rather than from file content, so `watchlist.py --check` does not gate on it. Ages are not printed; only the crossing matters.
 
@@ -186,6 +186,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | continuous-claude-v3 | harness | 2026-06-22 | 120 |
 | copilotkit | framework | 2026-06-22 | 120 |
 | cost-audit-compress-recipe | None | 2026-06-22 | 180 |
+| cost-observability | tool | 2026-06-24 | 180 |
 | crewai | framework | 2026-06-22 | 120 |
 | ctx | tool | 2026-06-22 | 180 |
 | cua | harness | 2026-06-22 | 120 |
@@ -197,6 +198,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | deepseek-reasonix | platform | 2026-06-22 | 120 |
 | deer-flow | harness | 2026-06-22 | 120 |
 | design-council | plugin | 2026-06-22 | 180 |
+| design-extract | MCP server | 2026-08-23 | 120 |
 | desktopcommandermcp | MCP server | 2026-06-22 | 120 |
 | devfleet | MCP server | 2026-06-22 | 120 |
 | diagnosing-bugs | skill | 2026-06-22 | 180 |
@@ -207,6 +209,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | documentation-writer | skill | 2026-06-22 | 180 |
 | domain-modeling | skill | 2026-06-22 | 180 |
 | dspy | framework | 2026-08-04 | 120 |
+| ecc | harness | 2026-08-23 | 120 |
 | eigent | platform | 2026-06-22 | 120 |
 | eino | framework | 2026-06-22 | 120 |
 | evalview | MCP server | 2026-06-22 | 120 |
@@ -227,6 +230,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | firecrawl-mcp | MCP server | 2026-06-22 | 120 |
 | flow-aixle | platform | 2026-08-07 | 120 |
 | flow-next | plugin | 2026-06-22 | 180 |
+| flowise | platform | 2026-08-23 | 120 |
 | flue | framework | 2026-08-04 | 120 |
 | forgecode | harness | 2026-06-22 | 120 |
 | forkd | tool | 2026-06-22 | 180 |
@@ -240,6 +244,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | gbrain | harness | 2026-08-04 | 120 |
 | gemini-cli | platform | 2026-06-22 | 120 |
 | gemini-skills | skill | 2026-06-22 | 180 |
+| generative-ui-frameworks | None | 2026-06-24 | 180 |
 | genericagent | harness | 2026-06-22 | 120 |
 | gentle-ai | harness | 2026-06-22 | 120 |
 | gentleman-book-mcp | MCP server | 2026-06-22 | 120 |
@@ -359,6 +364,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | open-multi-agent | framework | 2026-06-22 | 120 |
 | open-slide | tool | 2026-06-22 | 180 |
 | opencode-swarm | plugin | 2026-06-22 | 180 |
+| opencode | platform | 2026-08-23 | 120 |
 | opendocswork-mcp | MCP server | 2026-06-22 | 120 |
 | openinference | framework | 2026-08-04 | 120 |
 | openreview | tool | 2026-06-22 | 180 |
@@ -442,6 +448,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | skillopt | framework | 2026-06-22 | 120 |
 | skills-collections | None | 2026-06-22 | 180 |
 | skills-hub | tool | 2026-06-22 | 180 |
+| skillspector-scan-recommended-skills | None | 2026-06-24 | 180 |
 | skillspector | tool | 2026-06-22 | 180 |
 | skylos | tool | 2026-06-22 | 180 |
 | slidev | skill | 2026-06-22 | 180 |
@@ -451,6 +458,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | software-factory-harness | harness | 2026-08-04 | 120 |
 | sourcebot | platform | 2026-06-22 | 120 |
 | spec-driven-develop | skill | 2026-06-22 | 180 |
+| spec-kit | framework | 2026-08-23 | 120 |
 | squish-memory | MCP server | 2026-06-22 | 120 |
 | stop-slop | skill | 2026-06-22 | 180 |
 | storm | tool | 2026-06-22 | 180 |

@@ -3,6 +3,7 @@
 **Repo:** [chen9965/shift](https://github.com/chen9965/shift)
 **Stars:** 1,391 | **Last updated:** 2026-12-20 (pushed) | **License:** MIT
 **Last verified:** 2026-12-21 (repo page and README read; not installed)
+**Last triaged:** 2026-12-22  <!-- triaged: bulk -->
 **Dev loop stage:** Implement
 **Layer:** Tooling
 
@@ -94,6 +95,19 @@ isolate and display; shift tries to *grade*). The honest next question — can t
 worker be kept blind to the candidates in practice, and does that improve the merge decision
 on real bugs — is answered by reading `src/server/team-plan.ts` and running one task, not by
 this pass.
+
+## Triage note
+
+**Re-triaged 2026-12-22 by the P2 challenger band: no change.** Left at `discovery-log`.
+
+The band lists this row as challenging `claude-squad`, but the overlap is not a redundancy.
+`claude-squad` is a TUI that *manages* parallel sessions — it is a frontend for running several
+agents at once (`STACK.md`: "TUI for managing parallel agent sessions (tmux + git worktrees per
+task)"). shift's differentiator is the opposite half of the problem: it *grades* the output,
+by having a third worker author checks it never showed the candidates. `NEXT-EVALS.md` scores
+it at pressure 0, which is `triage.py` itself saying the incumbent does not cover this job. A
+`SKIP — redundant with claude-squad` would be a reason nobody made, so it was not written.
+Left for a hands-on eval, which is the honest home for a mechanism this specific.
 
 ## Catalog entry
 

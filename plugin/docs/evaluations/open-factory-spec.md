@@ -3,6 +3,7 @@
 **Repo:** [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec)
 **Stars:** 1,741 | **Last updated:** 2026-12-18 (pushed) | **License:** MIT
 **Last verified:** 2026-12-21 (repo page and README read; not run)
+**Last triaged:** 2026-12-22  <!-- triaged: bulk -->
 **Dev loop stage:** Plan
 **Layer:** Process
 
@@ -86,6 +87,18 @@ software factory rather than one implementation of one. It stays a lead rather t
 stronger on the same rule the rest of this repo follows: a spec was read, not exercised, and
 the open question — does a runner exist and does anyone's factory validate against this — is
 answered by the repo's own tooling, not by this pass.
+
+## Triage note
+
+**Re-triaged 2026-12-22 by the P3 backlog band: no change.** Left at `discovery-log`.
+
+P3's disposition is "leave; stamp only", and there is no incumbent to test for redundancy:
+this row is a *format* specification (`factory.yaml` plus a tree of worker, scorer and
+benchmark definitions), while its three named overlaps — `software-factory-plugin`,
+`software-factory-harness`, `factory (addyosmani)` — are runnable artefacts. A spec is not
+redundant with an implementation of a different spec. Stamped so the next pass skips it; the
+open question that would change its band (does any runner actually validate against this?)
+needs someone to read the repo's tooling, not another unattended pass.
 
 ## Catalog entry
 

@@ -65,7 +65,6 @@ _Listing 12 of 172 — rerun `uv run triage.py` and read the source for the tail
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
-| shift | Implement | 7.7 | challenges claude-squad · pressure 0, gap 5.7 | `/triage-lead shift` |
 | openskills | Skills & Plugins | 26.6 | challenges skill-creator · pressure 9, gap 6.6 | `/triage-lead openskills` |
 | gstack | Implement | 25.7 | challenges GSD · pressure 9, gap 5.7 | `/triage-lead gstack` |
 | agentsview | Outer Loop | 25.4 | challenges abtop · pressure 8, gap 7.4 | `/triage-lead agentsview` |
@@ -77,6 +76,7 @@ _Listing 12 of 172 — rerun `uv run triage.py` and read the source for the tail
 | garak | Outer Loop | 21.4 | challenges SkillSpector · pressure 6, gap 7.4 | `/triage-lead garak` |
 | skill-scanner | Review | 21.2 | challenges SkillSpector · pressure 7, gap 7.2 | `/triage-lead skill-scanner` |
 | agnix | Review | 21.2 | challenges SkillSpector · pressure 6, gap 7.2 | `/triage-lead agnix` |
+| Skill_Seekers | Skills & Plugins | 20.6 | challenges skill-creator · pressure 6, gap 6.6 | `/triage-lead Skill_Seekers` |
 
 ## P3 backlog — 399 leads
 
@@ -86,7 +86,6 @@ _Listing 12 of 399 — rerun `uv run triage.py` and read the source for the tail
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
-| open-factory-spec | Implement | 5.7 | pressure 0, gap 5.7 | `/triage-lead open-factory-spec` |
 | CLIProxyAPI | Implement | 25.7 | pressure 10, gap 5.7 | `/triage-lead CLIProxyAPI` |
 | claude-code-router | Implement | 25.7 | pressure 9, gap 5.7 | `/triage-lead claude-code-router` |
 | qwen-code | Implement | 25.7 | pressure 9, gap 5.7 | `/triage-lead qwen-code` |
@@ -98,6 +97,7 @@ _Listing 12 of 399 — rerun `uv run triage.py` and read the source for the tail
 | slidev | Skills & Plugins | 22.6 | pressure 7, gap 6.6 | `/triage-lead slidev` |
 | ccpm | Plan | 21.8 | pressure 7, gap 5.8 | `/triage-lead ccpm` |
 | pi | Implement | 21.7 | pressure 8, gap 5.7 | `/triage-lead pi` |
+| fast-agent | Implement | 21.7 | pressure 7, gap 5.7 | `/triage-lead fast-agent` |
 
 ## P4 mechanical-skip — 0 leads
 
