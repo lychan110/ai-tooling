@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 949 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 951 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -147,6 +147,7 @@ All 949 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | orca | platform | ✓ | ✓ | discovery-log | REVIEW |
 | shift | tool | ✓ | ✓ | discovery-log | REVIEW |
 | diri | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| cove | platform | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | hermes-conductor | reference | | ✓ | discovery-log | SOURCE-ONLY |
 | foreman | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | task-state-guard | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -542,6 +543,7 @@ All 949 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | bernstein | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | claude-code-action | tool | ✓ | ✓ | ADOPT | RUN |
 | worktrunk | tool | | ✓ | discovery-log | REVIEW |
+| clove | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | gitbutler | tool | ✓ | ✓ | CONDITIONAL | RUN |
 | no-negative-echo | skill | | ✓ | discovery-log | SOURCE-ONLY |
 
@@ -1034,10 +1036,10 @@ All 949 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 83 | 35 | 6 | 42% |
-| Implement | 289 | 124 | 4 | 43% |
+| Implement | 290 | 124 | 4 | 43% |
 | Verify | 35 | 14 | 2 | 40% |
 | Review | 99 | 28 | 3 | 28% |
-| Ship | 5 | 2 | 1 | 40% |
+| Ship | 6 | 2 | 1 | 33% |
 | Reflect | 10 | 5 | 3 | 50% |
 | Outer Loop | 84 | 22 | 3 | 26% |
 | Skills & Plugins | 124 | 42 | 4 | 34% |
@@ -1045,4 +1047,4 @@ All 949 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | MCP Servers | 57 | 20 | 2 | 35% |
 | Research & Discovery | 24 | 8 | 1 | 33% |
 | Reference | 59 | 17 | 4 | 29% |
-| **Total** | **949** | **348** | **35** | **37%** |
+| **Total** | **951** | **348** | **35** | **37%** |

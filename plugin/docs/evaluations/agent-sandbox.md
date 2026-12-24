@@ -1,7 +1,7 @@
 # Evaluation: agent-sandbox
 
 **Repo:** [agent-sandbox/agent-sandbox](https://github.com/agent-sandbox/agent-sandbox)
-**Stars:** ~150 | **Last updated:** 2026-06-08 | **License:** Apache-2.0
+**Stars:** ~248 | **Last updated:** 2026-12-24 | **License:** none declared as of 2026-12-24 (was Apache-2.0)
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
 **Last triaged:** 2026-08-04  <!-- triaged: bulk -->
 **Dev loop stage:** Implement (code-execution infrastructure)
@@ -46,7 +46,7 @@ gh api repos/agent-sandbox/agent-sandbox/readme --jq '.content' | base64 -d
 | Speed | neutral | Performance unverified; K8s scheduling adds startup variance |
 | Maintainability | + | E2B compatibility avoids SDK rewrites; MCP-managed lifecycle |
 | Safety | + | Per-agent/per-user multi-tenant isolation for untrusted code |
-| Cost Efficiency | + | Self-hosted, free (Apache-2.0); you own the compute |
+| Cost Efficiency | + | Self-hosted, free of licence cost (no licence declared as of 2026-12-24); you own the compute |
 
 ## Verdict
 
@@ -76,4 +76,4 @@ _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutler
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [agent-sandbox](https://github.com/agent-sandbox/agent-sandbox) | tool | Self-hosted, E2B-compatible agent sandboxes (Apache-2.0) — K8s + container isolation with a RESTful API and MCP server for per-agent/per-user, multi-session, multi-tenant sandboxes running untrusted LLM code/browser/shell | Want an open-source, self-hosted E2B/Blaxel alternative with per-user isolation and MCP-managed lifecycle, without raw Kubernetes | daytona, e2b (ext.), chrome-devtools-mcp |
+| [agent-sandbox](https://github.com/agent-sandbox/agent-sandbox) | tool | Self-hosted, E2B-compatible agent sandboxes (⚠️ no licence declared as of 2026-12-24) — K8s + container isolation with a RESTful API and MCP server for per-agent/per-user, multi-session, multi-tenant sandboxes running untrusted LLM code/browser/shell | Want a self-hosted E2B/Blaxel alternative with per-user isolation and MCP-managed lifecycle, without raw Kubernetes | daytona, e2b (ext.), chrome-devtools-mcp |

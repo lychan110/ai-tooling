@@ -43,4 +43,4 @@ _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutler
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [tambo](https://github.com/tambo-ai/tambo) | framework | Generative-UI React SDK — an agent picks Zod-registered components and streams their props (MIT, ★11K) | Wiring an LLM to choose and populate your real UI components needs hand-coded tool-call plumbing | CopilotKit, assistant-ui, vercel-ai, hashbrown |
+| [tambo](https://github.com/tambo-ai/tambo) | framework | ⚠️ this repo is archived (last push 2026-12). Generative-UI React SDK — an agent picks Zod-registered components and streams their props (MIT, ★11K) | Wiring an LLM to choose and populate your real UI components needs hand-coded tool-call plumbing | CopilotKit, assistant-ui, vercel-ai, hashbrown |
