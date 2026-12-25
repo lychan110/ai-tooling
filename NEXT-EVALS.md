@@ -9,9 +9,9 @@ Leads are grouped into **bands**, not a single ranked list. Within a band the or
 | Band | Definition | Leads | An agent may conclude |
 |------|------------|-------|-----------------------|
 | **P0 measure** | score-ranked head | 25 | human or `eval-runner` only — the one band that may reach ADOPT |
-| **P1 successor-check** | `archived == true` | 1 | repoint the link to a successor, or SKIP "archived, no successor" |
+| **P1 successor-check** | `archived == true` | 0 | repoint the link to a successor, or SKIP "archived, no successor" |
 | **P2 challenger** | overlaps a tool already in STACK | 173 | SKIP "redundant with `<incumbent>`", or leave at discovery-log |
-| **P3 backlog** | everything else | 399 | leave; stamp `**Last triaged:**` only |
+| **P3 backlog** | everything else | 400 | leave; stamp `**Last triaged:**` only |
 | **P4 mechanical-skip** | vendored Type under a disqualifying license | 0 | SKIP — zero judgement |
 | **P5 ships-inside** | the row declares a `Ships inside` container (#343) | 5 | settle the container, or SKIP "ships inside `<container>`" — never an independent lead |
 
@@ -49,15 +49,13 @@ _human or `eval-runner` only — the one band that may reach ADOPT._
 | ruflo | Implement | 27.7 | pressure 10, gap 5.7 | `/evaluate-tool ruflo` |
 | claude-octopus | Review | 27.2 | pressure 9, gap 7.2 | `/evaluate-tool claude-octopus` |
 
-## P1 successor-check — 1 leads
+## P1 successor-check — 0 leads
 
 _repoint the link to a successor, or SKIP "archived, no successor"._
 
 _Fact-driven: a row leaves when `archived` clears or its successor is linked. A `**Last triaged:**` stamp changes nothing here._
 
-| Tool | Stage | Score | Why | Command |
-|------|-------|-------|-----|---------|
-| agent-safe-pipeline | Outer Loop | 7.4 | pressure 0, gap 7.4 | `/triage-lead agent-safe-pipeline` |
+_(none)_
 
 ## P2 challenger — 173 leads
 
@@ -80,11 +78,11 @@ _Listing 12 of 173 — rerun `uv run triage.py` and read the source for the tail
 | skill-scanner | Review | 21.2 | challenges SkillSpector · pressure 7, gap 7.2 | `/triage-lead skill-scanner` |
 | agnix | Review | 21.2 | challenges SkillSpector · pressure 6, gap 7.2 | `/triage-lead agnix` |
 
-## P3 backlog — 399 leads
+## P3 backlog — 400 leads
 
 _leave; stamp `**Last triaged:**` only._
 
-_Listing 12 of 399 — rerun `uv run triage.py` and read the source for the tail (no silent cap)._
+_Listing 12 of 400 — rerun `uv run triage.py` and read the source for the tail (no silent cap)._
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|

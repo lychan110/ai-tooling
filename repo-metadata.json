@@ -2041,15 +2041,15 @@
     "resolved_name": "daytonaio/daytona",
     "stars": 71063
   },
-  "decionis/agent-safe-pipeline": {
-    "archived": true,
+  "decionis/agentsafe": {
+    "archived": false,
     "discontinued": null,
-    "fetched_at": "2026-12-24",
+    "fetched_at": "2026-12-25",
     "license_lost": false,
     "license_spdx": "Apache-2.0",
-    "pushed_at": "2026-12-24T10:35:23Z",
-    "resolved_name": "decionis/agent-safe-pipeline",
-    "stars": 0
+    "pushed_at": "2026-12-25T12:02:03Z",
+    "resolved_name": "decionis/agentsafe",
+    "stars": 650
   },
   "deepaksinghcs14/deadeye-cc": {
     "archived": false,

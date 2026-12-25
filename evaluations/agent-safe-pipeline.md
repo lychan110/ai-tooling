@@ -1,9 +1,10 @@
 # Evaluation: agent-safe-pipeline
 
-**Repo:** [decionis/agent-safe-pipeline](https://github.com/decionis/agent-safe-pipeline)
-**Stars:** 294 | **Last updated:** 2026-08-14 (pushed) | **License:** Apache-2.0
-**Last verified:** 2026-08-14
-**Last triaged:** 2026-08-14  <!-- triaged: bulk -->
+**Repo:** [decionis/agentsafe](https://github.com/decionis/agentsafe) — successor; the former
+`decionis/agent-safe-pipeline` is a read-only archive
+**Stars:** 650 | **Last updated:** 2026-12-25 (pushed) | **License:** Apache-2.0
+**Last verified:** 2026-12-25
+**Last triaged:** 2026-12-25  <!-- triaged: bulk -->
 **Dev loop stage:** Outer Loop
 **Layer:** Infrastructure
 
@@ -34,8 +35,17 @@ mechanical dismissal.
 
 _Triaged 2026-08-14 by the P3 backlog band (daily discovery routine)._
 
+**Verified 2026-12-25 by the P1 successor-check band:** the successor is not inferred — the
+archived repo's own GitHub description reads *"Moved to decionis/agentsafe. Read-only archive
+that keeps pinned references working."* The successor is live and not archived, carries the same
+Apache-2.0 licence, and has broadened from a reference architecture into a shippable runtime
+("library, HTTP gateway, MCP proxy and CLI" for Decionis Control) — so the row is repointed
+rather than SKIPped, and the earlier SOURCE-ONLY read describes the archive, not the successor.
+The verdict stays at `discovery-log`: an eliminate-only pass may repoint the link, not promote
+the row, and the successor's expanded packaging has not been exercised here.
+
 ## Catalog entry
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [agent-safe-pipeline](https://github.com/decionis/agent-safe-pipeline) | framework | ⚠️ this repo is archived (last push 2026-12). Reference architecture (Apache-2.0) where agents propose actions but cannot authorize them — immutable intent capture, an independent policy verdict, and a single-use execution grant | Agents that both decide and execute a risky action have no separation of powers; want ALLOW/ESCALATE/BLOCK judged independently before a SafeExecutor consumes a one-time intent-bound grant | decern, agent-governance-toolkit, NeMo-Guardrails |
+| [agent-safe-pipeline](https://github.com/decionis/agentsafe) | framework | Open-source runtime for Decionis Control (Apache-2.0) where agents act only within delegated authority — your policy clears routine calls, exceptions wait for a person, and every decision leaves an auditor-checkable record; ships as library, HTTP gateway, MCP proxy and CLI. Successor to the archived `decionis/agent-safe-pipeline` | Agents that both decide and execute a risky action have no separation of powers; want routine calls cleared by policy, exceptions escalated to a person, and each decision independently auditable | decern, agent-governance-toolkit, NeMo-Guardrails |
