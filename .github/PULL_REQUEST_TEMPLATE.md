@@ -1,27 +1,28 @@
 ## Summary
 
-One paragraph naming: the exact changed-file set, the scope of the behavior (no more, no less), the deploy tree or external-service path if the change touches them, and the CI status on the pushed head.
+One paragraph: the changed-file set, the scope of the behavior (no more, no
+less), and the deploy tree or external-service path if the change touches one.
 
-Issue link: `Closes #N` when this PR fully addresses the issue (GitHub closes it on merge). `Refs #N` plus a comment on the issue itself when only partially addressed — never `Closes` for partial work.
+Issue link: `Closes #<n>` when this PR fully addresses the issue, otherwise
+`Refs #<n>` plus a comment on the issue naming what remains. Commits use `Refs`
+only - closing keywords belong here in the PR body.
 
 ## What changed
 
-- Distinct behavior 1 — file(s): path(s)
-- Distinct behavior 2 — file(s): path(s)
+One bullet per distinct behavior, with file paths.
 
-## Verification
+## Verification (PR checks on the pushed head - read each, do not infer)
 
-CI on the pushed head: `<pass|fail>` — exact command and result (or `not yet run` if this PR hasn't been pushed).
+- CI: <pass|fail> (or "not yet run") - exact command and short verbatim result
+- commit-lint (if this repo runs a subject gate): <pass|fail>
+- Kilo review: 0 CRITICAL, 0 WARNING, 0 SUGGESTION on the pushed head
 
-## Specs & audits
+## Specs & audits (only if an artifact already exists - never create one to fill this)
 
-- `thoughts/specs/<file>.md` — only when a spec artifact already exists for this change
-- `thoughts/audits/<file>.md` — only when an audit artifact already exists for this change
+Name the existing spec/audit file(s) - e.g. docs/specs/ or thoughts/specs/,
+whichever this repo uses. If none exist, write "none".
 
-## Base poisoning disclosure
+## Base gates (fill only if the base is red)
 
-If base gates are red on files outside this PR's changed set, name the base SHA and affected files here; failures naming PR-touched files are PR defects and must be fixed before push.
-
-## Kilo verdict (Kilo-reviewed repos only)
-
-Target: 0 CRITICAL · 0 WARNING · 0 SUGGESTION on the pushed head. Read the first verdict block, not previous rounds.
+If the base CI is red for files this PR does not touch, name the base SHA and
+affected files and say it predates the branch. Otherwise "n/a".
