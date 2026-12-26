@@ -14,13 +14,13 @@ One bullet per distinct behavior, with file paths.
 ## Verification (PR checks on the pushed head - read each, do not infer)
 
 - CI: <pass|fail> (or "not yet run") - exact command and short verbatim result
-- commit-lint (if this repo runs a subject gate): <pass|fail>
+- commit-lint: <pass|fail> (this repo runs a subject gate)
 - Kilo review: 0 CRITICAL, 0 WARNING, 0 SUGGESTION on the pushed head
 
 ## Specs & audits (only if an artifact already exists - never create one to fill this)
 
-Name the existing spec/audit file(s) - e.g. docs/specs/ or thoughts/specs/,
-whichever this repo uses. If none exist, write "none".
+Name the existing spec/audit file(s) under docs/specs/ or docs/audits/.
+If none exist, write "none".
 
 ## Base gates (fill only if the base is red)
 
