@@ -28,7 +28,7 @@ Candidates the [STACK.md](STACK.md) prose flags for a hands-on eval before any p
 | [brooks-lint](https://github.com/hyhmrright/brooks-lint) | flagged for a hands-on eval |
 
 <!-- WATCHLIST:STALE:START -->
-## 3. Stale / undated evals (468 stale)
+## 3. Stale / undated evals (469 stale)
 
 A point-in-time eval rots. The staleness sweep flags evals whose `**Last verified:**` date is older than its category threshold. This section is a **report**, refreshed by `make fix` — it is the one part of this page derived from today's date rather than from file content, so `watchlist.py --check` does not gate on it. Ages are not printed; only the crossing matters.
 
@@ -415,6 +415,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | ralph | harness | 2026-08-04 | 120 |
 | re_gent | tool | 2026-06-22 | 180 |
 | recommended-tools | None | 2026-06-22 | 180 |
+| recuris | framework | 2026-08-27 | 120 |
 | ref-tools-mcp | MCP server | 2026-06-22 | 120 |
 | refly | platform | 2026-06-22 | 120 |
 | repomix | tool | 2026-06-22 | 180 |
