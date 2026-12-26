@@ -19,8 +19,9 @@ One bullet per distinct behavior, with file paths.
 
 ## Specs & audits (only if an artifact already exists - never create one to fill this)
 
-Name the existing spec/audit file(s) under docs/specs/ or docs/audits/.
+Name the existing spec/audit file(s) under thoughts/specs/ or thoughts/audits/.
 If none exist, write "none".
+Carry any decision or constraint this change touches in docs/agents/ (the repo wiki).
 
 ## Base gates (fill only if the base is red)
 
