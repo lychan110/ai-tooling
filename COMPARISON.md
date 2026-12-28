@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 951 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 953 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -402,6 +402,7 @@ All 951 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | codex-guard | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | web-quality-skills | skill | | ✓ | ADOPT | MEASURED |
 | opencli | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| pinpoint | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | browser-use | framework | | ✓ | discovery-log | REVIEW |
 | groundhog | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | nanobrowser | tool | | ✓ | SKIP | REVIEW |
@@ -541,6 +542,7 @@ All 951 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | Tool | Type | Auto | Free | Evaluated | Evidence |
 |------|------|------|------|------|------|
 | bernstein | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| OpenFactory | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | claude-code-action | tool | ✓ | ✓ | ADOPT | RUN |
 | worktrunk | tool | | ✓ | discovery-log | REVIEW |
 | clove | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1037,9 +1039,9 @@ All 951 tools from CATALOG.md with dev loop stage, automation capability, pricin
 |-------|-------|-----------|-------------|-------------|
 | Plan | 83 | 35 | 6 | 42% |
 | Implement | 290 | 124 | 4 | 43% |
-| Verify | 35 | 14 | 2 | 40% |
+| Verify | 36 | 14 | 2 | 39% |
 | Review | 99 | 28 | 3 | 28% |
-| Ship | 6 | 2 | 1 | 33% |
+| Ship | 7 | 2 | 1 | 29% |
 | Reflect | 10 | 5 | 3 | 50% |
 | Outer Loop | 84 | 22 | 3 | 26% |
 | Skills & Plugins | 124 | 42 | 4 | 34% |
@@ -1047,4 +1049,4 @@ All 951 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | MCP Servers | 57 | 20 | 2 | 35% |
 | Research & Discovery | 24 | 8 | 1 | 33% |
 | Reference | 59 | 17 | 4 | 29% |
-| **Total** | **951** | **348** | **35** | **37%** |
+| **Total** | **953** | **348** | **35** | **37%** |
