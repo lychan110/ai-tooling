@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 953 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 956 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -646,6 +646,8 @@ All 953 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | d-code | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | agit | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | ltrace | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| loglane | platform | | ✓ | discovery-log | SOURCE-ONLY |
+| trajectdb | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | agent-track | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | kanzo | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | canban | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -850,6 +852,7 @@ All 953 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | agentic-stack | tool | | ✓ | discovery-log | REVIEW |
 | guild | tool | | ✓ | discovery-log | REVIEW |
 | memsearch | tool | ✓ | ✓ | discovery-log | REVIEW |
+| mirabase | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | supermemory | platform | ✓ | ✓ | discovery-log | REVIEW |
 | honcho | platform | ✓ | ✓/$ | discovery-log | REVIEW |
 | MemPalace | tool | ✓ | ✓ | discovery-log | REVIEW |
@@ -1043,10 +1046,10 @@ All 953 tools from CATALOG.md with dev loop stage, automation capability, pricin
 | Review | 99 | 28 | 3 | 28% |
 | Ship | 7 | 2 | 1 | 29% |
 | Reflect | 10 | 5 | 3 | 50% |
-| Outer Loop | 84 | 22 | 3 | 26% |
+| Outer Loop | 86 | 22 | 3 | 26% |
 | Skills & Plugins | 124 | 42 | 4 | 34% |
-| Memory & Context | 80 | 31 | 2 | 39% |
+| Memory & Context | 81 | 31 | 2 | 38% |
 | MCP Servers | 57 | 20 | 2 | 35% |
 | Research & Discovery | 24 | 8 | 1 | 33% |
 | Reference | 59 | 17 | 4 | 29% |
-| **Total** | **953** | **348** | **35** | **37%** |
+| **Total** | **956** | **348** | **35** | **36%** |
